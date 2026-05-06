@@ -1,0 +1,10 @@
+{
+  "id": "notebooklm-sync",
+  "name": "NotebookLM Sync",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.5",
+  "description": "Obsidian wiki を Google NotebookLM ソース用 TXT にエクスポートします",
+  "author": "kudonaoto",
+  "authorUrl": "https://farspect.com",
+  "isDesktopOnly": true
+}
